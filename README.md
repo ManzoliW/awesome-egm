@@ -50,13 +50,14 @@
 
 ## Official
 
-- [google/elephant-goldfish-model](https://github.com/google/elephant-goldfish-model) - Google's open-source plugin for designing and reviewing software with agents (Apache-2.0). It supports Claude Code, Claude Cowork, Codex, ChatGPT desktop, Antigravity, Cursor, Gemini, OpenCode, Copilot and Muse.
+- [google/elephant-goldfish-model](https://github.com/google/elephant-goldfish-model) - Google's open-source plugin for designing and reviewing software with agents (Apache-2.0). It supports Claude Code, Claude Cowork, Codex, ChatGPT desktop, Antigravity, Cursor, Gemini, OpenCode, Copilot and Muse, with experimental support for Windsurf (now Devin Desktop).
   - [egm.dev](https://egm.dev) - Project website.
   - [Getting started](https://github.com/google/elephant-goldfish-model/blob/main/docs/getting_started.md) - First run, from brainstorm to approved spec.
   - [60-second review on existing code](https://github.com/google/elephant-goldfish-model#try-a-60-second-review-on-existing-code) - Quickstart for brownfield projects: review existing docs and check documentation drift.
   - [Harness guide](https://github.com/google/elephant-goldfish-model/blob/main/docs/harnesses.md) - Setup notes for each supported agent.
   - [Architecture](https://github.com/google/elephant-goldfish-model/blob/main/docs/designs/architecture.md) - EGM lifecycle and system design.
   - [Review pipeline design](https://github.com/google/elephant-goldfish-model/blob/main/docs/designs/review.md) - How the five review stages and seven reviewer personas work.
+  - [Windsurf support design](https://github.com/google/elephant-goldfish-model/blob/main/docs/designs/windsurf_support.md) - Experimental Windsurf (Devin Desktop) adapter and its recorded test evidence.
   - [FAQ](https://github.com/google/elephant-goldfish-model/blob/main/docs/faq.md) - Alternatives, review bottlenecks, velocity and other common questions.
   - [Muse integration](https://github.com/google/elephant-goldfish-model/blob/main/docs/muse.md) - Installing and running EGM in Muse.
   - [Releases](https://github.com/google/elephant-goldfish-model/releases) - Version history and changelogs. The latest release is v0.1.1 (Nov 6, 2026).
@@ -95,7 +96,7 @@ muse plugins install ./elephant-goldfish-model --scope user
 muse plugins approve egm
 ```
 
-On the ChatGPT or Codex desktop app, install the published plugin listing linked above. Cursor can install it from its marketplace catalog. For Claude Cowork, ChatGPT Work, Cursor, Gemini CLI, OpenCode and Copilot, follow the harness guide linked above. In Claude Code and Antigravity, skills use the `/egm:` prefix, for example `/egm:egm-brainstorm`.
+On the ChatGPT or Codex desktop app, install the published plugin listing linked above. Cursor can install it from its marketplace catalog. For Claude Cowork, ChatGPT Work, Cursor, Gemini CLI, OpenCode, Copilot and the experimental Windsurf (Devin) adapter, follow the harness guide linked above. In Claude Code and Antigravity, skills use the `/egm:` prefix, for example `/egm:egm-brainstorm`.
 
 > ⚠️ Brainstorm and review need an agent that can start fresh subagents. A review that runs in the same context "is not a Goldfish review", so EGM stops instead.
 
@@ -138,6 +139,7 @@ Community projects that bring EGM to other agents and harnesses. Unless a projec
 - [thesawdawg/pi-egm](https://github.com/thesawdawg/pi-egm) - Pi-compatible plugin built from the Google repo.
 - [summerjch/pi-egm-design-review](https://github.com/summerjch/pi-egm-design-review) - EGM-inspired design review for Pi: five snapshot-only reviewers with no file, shell or delegation tools.
 - [asolis87/gentle-goldfish](https://github.com/asolis87/gentle-goldfish) - Fresh-context review skills for Pi and Gentle Shell: comprehension, zoom-out and spec drift reports.
+- [luisdamora/pi-elephant-goldfish-model](https://github.com/luisdamora/pi-elephant-goldfish-model) - Community Pi package: your Pi session is the Elephant and fresh subagents act as Goldfish reviewers.
 
 ### Mistral Vibe
 
@@ -151,6 +153,7 @@ Community projects that bring EGM to other agents and harnesses. Unless a projec
 - [marcelosf80/dsh-elephant-goldfish](https://github.com/marcelosf80/dsh-elephant-goldfish) - EGM skills as an installable DeepSeek Harness bundle.
 - [uzair-suria/dsh-egm](https://github.com/uzair-suria/dsh-egm) - EGM workflows as DSH skills and Agent Presets, generated from the upstream repo.
 - [643048695/dsh-egm](https://github.com/643048695/dsh-egm) - Design-review gate for DSH: the Elephant drafts, zero-context Goldfish attack the draft, and you approve.
+- [Julioalbertotc/Egm_en_deepseek_harness](https://github.com/Julioalbertotc/Egm_en_deepseek_harness) - 🇲🇽 Guide to installing the official EGM plugin in DeepSeek Harness, in Spanish.
 
 ### Hermes Agent
 
@@ -198,6 +201,8 @@ EGM combined with other spec-driven development (SDD) frameworks.
 - [lutfi-zain/openspec-schema-egm](https://github.com/lutfi-zain/openspec-schema-egm) - EGM as a schema for [OpenSpec](https://github.com/Fission-AI/OpenSpec), published on npm as `openspec-schema-egm`.
 - [vanguard-lint/vanguard-spec](https://github.com/vanguard-lint/vanguard-spec) - Spec verification harness, designed around EGM, that locks down architectural invariants before code is written and shows when specs go stale.
 - [rariasdev/architechai-plugin](https://github.com/rariasdev/architechai-plugin) - 🇪🇸 Claude Code plugin that interviews you like a senior architect, writes a phased plan and turns it into a kanban of EGM-based prompts.
+- [jamartif/speckfish](https://github.com/jamartif/speckfish) - Headless Spec Kit and EGM orchestrator over the claude, copilot and codex CLIs, with per-run artifacts, a machine-readable verdict and exit codes for CI.
+- [destor/egm-openspec](https://github.com/destor/egm-openspec) - OpenSpec skills: fresh-context reviewers check the spec, then each task runs through a coder, reviewer and approval gate. Mainly targets Copilot.
 
 ## Tools and Utilities
 
@@ -228,6 +233,7 @@ EGM applied outside ordinary software specs, often through `egm-review-loop` wit
 Projects that build on the fresh-context review idea and add their own roles or loops.
 
 - [sherol/squirrels](https://github.com/sherol/squirrels) - Adds Squirrels to the pattern: bounded, autonomous delegates that forage, cache findings and report back. Runs on top of the official plugin or vshvedov/elephant-goldfish.
+- [paulpriyam/spec2pr](https://github.com/paulpriyam/spec2pr) - Claude Code plugin that takes a ticket or idea to a reviewed, tested PR: Spec Kit spec, zero-context spec test, agent team, checks in the real app and a live dashboard.
 - [roomi-fields/roomis-grillhouse](https://github.com/roomi-fields/roomis-grillhouse) - Claude Code framework where a "grill" settles the architecture, then fresh agents write tests and code and review them.
 - [Mgabr90/autonomous-delivery](https://github.com/Mgabr90/autonomous-delivery) - Autonomous plan, design-review, build, review and fix loop with fresh-eyes review and an independent gate.
 - [asteria-core/biome](https://github.com/asteria-core/biome) - Multi-agent software engineering ecosystem with Elephant, Goldfish, Beaver and Woodpecker roles.
@@ -254,6 +260,8 @@ Projects that build on the fresh-context review idea and add their own roles or 
 - [Google's Open-Source Elephant-Goldfish Model (EGM) for AI Agents](https://logic42.ai/articles/google-elephant-goldfish-model-open-source-ai-agents) - Logic42 overview, with a comparison to Spec Kit and Kiro.
 - [Elephant-Goldfish Model: reviewers with no memory check your AI's design](https://senn-tech.com/en/blog/elephant-goldfish-model-google-design-review) - Senn Tech explainer.
 - [Google's Elephant-Goldfish Model: Spec Before Code](https://byteiota.com/googles-elephant-goldfish-model-spec-before-code/) - Overview from byteiota.
+- [How to Install and Use Google's EGM Plugin (Elephant Goldfish)](https://goremy.ai/blog/articles/google-egm-elephant-goldfish-model-plugin) - Remy install and usage guide.
+- [Google's Elephant-Goldfish Model: Designing Software with Memory, Reviewing It with Fresh Eyes](https://medium.com/@danushidk507/googles-elephant-goldfish-model-designing-software-with-memory-reviewing-it-with-fresh-eyes-28a05f43d755) - Medium explainer.
 - [EGM Plugin: Installation in Claude Code and Codex, Workflow, and Use Cases](https://smartscope.blog/en/blog/elephant-goldfish-model-egm-plugin-installation-claude-code-2026/) - SmartScope install guide.
 - [The Elephant-Goldfish Model: Why the AI That Knows Least Reviews Best](https://towardsai.com/p/machine-learning/the-elephant-goldfish-model-why-the-ai-that-knows-least-reviews-best) - Towards AI deep dive.
 - [EGM: Design and Review Skills for AI Coding Agents](https://www.beri.net/learning/google-elephant-goldfish-model-egm-docs) - Beri learning page.
