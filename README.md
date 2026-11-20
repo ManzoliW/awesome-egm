@@ -25,6 +25,7 @@
   - [OpenCode](#opencode)
   - [Pi Coding Agent](#pi-coding-agent)
   - [Mistral Vibe](#mistral-vibe)
+  - [Kimi Code CLI](#kimi-code-cli)
   - [DeepSeek Harness](#deepseek-harness)
   - [Hermes Agent](#hermes-agent)
   - [Other Harnesses and Installers](#other-harnesses-and-installers)
@@ -67,15 +68,16 @@
 
 **Built-in skills**
 
-| Skill              | What it does                                                                            |
-| ------------------ | --------------------------------------------------------------------------------------- |
-| `egm-brainstorm`   | Tests an idea under a no-code rule and writes `concepts_brief.md`.                      |
-| `egm-draft`        | Turns the brief or notes into a design document, `design_draft.md`.                     |
-| `egm-review`       | Runs a five-stage review with fresh Goldfish agents.                                    |
-| `egm-resolve`      | Works through the review findings and agrees on changes.                                |
-| `egm-review-loop`  | Runs a chosen group of reviewers against chosen standards. Works for any document type. |
-| `egm-bootstrap`    | Creates or updates design docs for an existing codebase.                                |
-| `egm-drift-report` | Compares checked-in docs with the current source code.                                  |
+| Skill              | What it does                                                                                                   |
+| ------------------ | -------------------------------------------------------------------------------------------------------------- |
+| `egm-brainstorm`   | Tests an idea under a no-code rule and writes `concepts_brief.md`.                                             |
+| `egm-draft`        | Turns the brief or notes into a design document, `design_draft.md`.                                            |
+| `egm-review`       | Runs a five-stage review with fresh Goldfish agents.                                                           |
+| `egm-resolve`      | Works through the review findings and agrees on changes.                                                       |
+| `egm-review-loop`  | Runs a chosen group of reviewers against chosen standards. Works for any document type.                        |
+| `egm-bootstrap`    | Creates or updates design docs for an existing codebase.                                                       |
+| `egm-drift-report` | Compares checked-in docs with the current source code.                                                         |
+| `egm-lite`         | Quick 5-step flow for small changes, spec revisions, refactors and bug fixes. On `main`, not yet in a release. |
 
 **Quick install**
 
@@ -148,6 +150,10 @@ Community projects that bring EGM to other agents and harnesses. Unless a projec
 
 - [Nosenzor/elephant-goldfish-vibe](https://github.com/Nosenzor/elephant-goldfish-vibe) - Standalone Agent Plugins 1.0 package that ports EGM to Mistral Vibe, with `/egm:*` skills and fresh-context Goldfish subagents.
 
+### Kimi Code CLI
+
+- [mnshkv/egm-kimi](https://github.com/mnshkv/egm-kimi) - Kimi Code CLI port of the official plugin: the main session is the Elephant and fresh-context subagents review as Goldfish.
+
 ### DeepSeek Harness
 
 - [dryw/dsh-egm](https://github.com/dryw/dsh-egm) - EGM for DeepSeek Harness, published on npm as `dsh-egm`. A context-rich session drafts the spec and fresh read-only agents review it.
@@ -156,6 +162,7 @@ Community projects that bring EGM to other agents and harnesses. Unless a projec
 - [marcelosf80/dsh-elephant-goldfish](https://github.com/marcelosf80/dsh-elephant-goldfish) - EGM skills as an installable DeepSeek Harness bundle.
 - [uzair-suria/dsh-egm](https://github.com/uzair-suria/dsh-egm) - EGM workflows as DSH skills and Agent Presets, generated from the upstream repo.
 - [643048695/dsh-egm](https://github.com/643048695/dsh-egm) - Design-review gate for DSH: the Elephant drafts, zero-context Goldfish attack the draft, and you approve.
+- [mulqizamzam/dsh-elephant-goldfish-model](https://github.com/mulqizamzam/dsh-elephant-goldfish-model) - 🇮🇩 DeepSeek Harness plugin that brings the EGM workflows to DSH, with an Indonesian README.
 - [Julioalbertotc/Egm_en_deepseek_harness](https://github.com/Julioalbertotc/Egm_en_deepseek_harness) - 🇲🇽 Guide to installing the official EGM plugin in DeepSeek Harness, in Spanish.
 
 ### Hermes Agent
@@ -170,6 +177,8 @@ Community projects that bring EGM to other agents and harnesses. Unless a projec
 - [Jehu/bb-elephant-goldfish](https://github.com/Jehu/bb-elephant-goldfish) - EGM for BB.
 - [Semdok/semdok-egm](https://github.com/Semdok/semdok-egm) - Plan features before coding: brainstorm, draft a design, and review it with fresh-context reviewers.
 - [sntxrr/swamp-egm](https://github.com/sntxrr/swamp-egm) - Runs EGM design-doc review, drift reports and finding resolution as headless swamp workflows (`@sntxrr/egm`).
+- [mcorreiam/egm-herdr](https://github.com/mcorreiam/egm-herdr) - 🇧🇷 Adapter for the Herdr terminal multiplexer. Goldfish reviewers run as fresh panes with OpenCode and Antigravity, with a model matrix per role.
+- [a1computerinc2026/rea-goldfish-android-arm64](https://github.com/a1computerinc2026/rea-goldfish-android-arm64) - Runs EGM, together with a reverse-engineering toolkit, on an Android arm64 phone through Termux.
 
 ## Independent Implementations and Skill Packs
 
@@ -184,6 +193,7 @@ Takes on the Elephant/Goldfish pattern that don't depend on Google's plugin.
 - [Fallenstedt/refined-elephant-goldfish](https://github.com/Fallenstedt/refined-elephant-goldfish) - Skills that help you understand the problem before you build a solution.
 - [chienweiluo/eg-skills](https://github.com/chienweiluo/eg-skills) - A personal Elephant/Goldfish engineering workflow.
 - [Demon1110/egm-elephant-goldfish-review](https://github.com/Demon1110/egm-elephant-goldfish-review) - 🇨🇳 Design-review workflow skill with a zero-context, read-only Goldfish, for system designs, requirements and product plans.
+- [kellymarvelsa/revision-pez-dorado](https://github.com/kellymarvelsa/revision-pez-dorado) - 🇪🇸 Claude Code skill that reviews specs against code, and standalone documents, with zero-context subagents.
 
 ## Forks and Extended Workflows
 
@@ -207,6 +217,7 @@ EGM combined with other spec-driven development (SDD) frameworks.
 - [vanguard-lint/vanguard-spec](https://github.com/vanguard-lint/vanguard-spec) - Spec verification harness, designed around EGM, that locks down architectural invariants before code is written and shows when specs go stale.
 - [rariasdev/architechai-plugin](https://github.com/rariasdev/architechai-plugin) - 🇪🇸 Claude Code plugin that interviews you like a senior architect, writes a phased plan and turns it into a kanban of EGM-based prompts.
 - [jamartif/speckfish](https://github.com/jamartif/speckfish) - Headless Spec Kit and EGM orchestrator over the claude, copilot and codex CLIs, with per-run artifacts, a machine-readable verdict and exit codes for CI.
+- [schmouli/ai-sdlc](https://github.com/schmouli/ai-sdlc) - AI development lifecycle toolkit that combines Spec Kit, EGM and a knowledge graph, with telemetry for each PR and a dashboard.
 - [destor/egm-openspec](https://github.com/destor/egm-openspec) - OpenSpec skills: fresh-context reviewers check the spec, then each task runs through a coder, reviewer and approval gate. Mainly targets Copilot.
 
 ## Tools and Utilities
@@ -270,6 +281,8 @@ Projects that build on the fresh-context review idea and add their own roles or 
 - [Design Like an Elephant, Review Like a Goldfish](https://medium.com/data-science-in-your-pocket/design-like-an-elephant-review-like-a-goldfish-googles-new-way-to-build-software-with-ai-90e2c88d1079) - Data Science in Your Pocket explainer.
 - [How to Install and Use Google's EGM Plugin (Elephant Goldfish)](https://goremy.ai/blog/articles/google-egm-elephant-goldfish-model-plugin) - Remy install and usage guide.
 - [Google's Elephant-Goldfish Model: Designing Software with Memory, Reviewing It with Fresh Eyes](https://medium.com/@danushidk507/googles-elephant-goldfish-model-designing-software-with-memory-reviewing-it-with-fresh-eyes-28a05f43d755) - Medium explainer.
+- [Elephant-Goldfish Model (EGM): Google's Plugin for Claude Code](https://www.adamgodigital.com/guides/elephant-goldfish-model) - Adam Digital guide.
+- [Elephant-Goldfish Model: Google's 18k-Star Agent Plugin](https://explainx.ai/blog/google-elephant-goldfish-model-egm-plugin-fresh-reviewers-design-specs-claude-code-codex-guide-2026) - Explainx guide for Claude Code and Codex.
 - [EGM Plugin: Installation in Claude Code and Codex, Workflow, and Use Cases](https://smartscope.blog/en/blog/elephant-goldfish-model-egm-plugin-installation-claude-code-2026/) - SmartScope install guide.
 - [The Elephant-Goldfish Model: Why the AI That Knows Least Reviews Best](https://towardsai.com/p/machine-learning/the-elephant-goldfish-model-why-the-ai-that-knows-least-reviews-best) - Towards AI deep dive.
 - [EGM: Design and Review Skills for AI Coding Agents](https://www.beri.net/learning/google-elephant-goldfish-model-egm-docs) - Beri learning page.
@@ -312,7 +325,7 @@ EGM is useful, but it isn't free or perfect. A full review starts 15 or more sub
 - [Exclude host instructions from Codex and Antigravity reviewers](https://github.com/google/elephant-goldfish-model/issues/237) - Open issue: on these agents, project files such as `AGENTS.md` still reach Goldfish reviewers. Claude Code reviewers start clean.
 - [Document review cost, duration, and plan limits](https://github.com/google/elephant-goldfish-model/issues/385) - Open issue asking for measured cost and time per review.
 - [Limit file access and parallelism during EGM reviews](https://github.com/google/elephant-goldfish-model/issues/262) - Open hardening issue about which linked files reviewers read automatically.
-- [EGM Lite design proposal](https://github.com/google/elephant-goldfish-model/blob/main/docs/designs/lite.md) - Proposed `/egm-lite` flow for smaller changes: critique pause, short checklist, scoped execution, adversarial code review and a resolution gate. Design only, not shipped yet.
+- [EGM Lite design](https://github.com/google/elephant-goldfish-model/blob/main/docs/designs/lite.md) - Design for the lighter `egm-lite` skill: critique pause, short checklist, scoped execution, adversarial code review and a resolution gate. Merged on `main` on Nov 18, 2026, but not yet in a tagged release.
 
 ## Community
 
