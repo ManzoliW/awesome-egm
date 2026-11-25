@@ -136,6 +136,7 @@ Community projects that bring EGM to other agents and harnesses. Unless a projec
 - [jope35/opencode-egm](https://github.com/jope35/opencode-egm) - OpenCode plugin for the Elephant-Goldfish Model.
 - [MaxiGP0/egm-opencode](https://github.com/MaxiGP0/egm-opencode) - Unofficial OpenCode V2 adapter that ships a pinned copy of the upstream skills. README in English and Spanish.
 - [sphinxcorp/opencode-egm](https://github.com/sphinxcorp/opencode-egm) - OpenCode V2 plugin with an `egm` orchestrator agent, eight read-only Goldfish reviewers and seven slash commands.
+- [JoCGM09/egm-es-opencode](https://github.com/JoCGM09/egm-es-opencode) - 🇪🇸 Minimal Spanish version for OpenCode with four Goldfish reviewers: architecture, UX/UI, security and tests.
 
 ### Pi Coding Agent
 
@@ -182,6 +183,7 @@ Community projects that bring EGM to other agents and harnesses. Unless a projec
 - [sntxrr/swamp-egm](https://github.com/sntxrr/swamp-egm) - Runs EGM design-doc review, drift reports and finding resolution as headless swamp workflows (`@sntxrr/egm`).
 - [mcorreiam/egm-herdr](https://github.com/mcorreiam/egm-herdr) - 🇧🇷 Adapter for the Herdr terminal multiplexer. Goldfish reviewers run as fresh panes with OpenCode and Antigravity, with a model matrix per role.
 - [a1computerinc2026/rea-goldfish-android-arm64](https://github.com/a1computerinc2026/rea-goldfish-android-arm64) - Runs EGM, together with a reverse-engineering toolkit, on an Android arm64 phone through Termux.
+- [garrettparris/paseo-swarm-board](https://github.com/garrettparris/paseo-swarm-board) - Paseo plugin: plan with EGM, then run a team of agents on a shared board with a model per role and independent verification.
 
 ## Independent Implementations and Skill Packs
 
@@ -254,6 +256,7 @@ Projects that build on the fresh-context review idea and add their own roles or 
 - [sherol/squirrels](https://github.com/sherol/squirrels) - Adds Squirrels to the pattern: bounded, autonomous delegates that forage, cache findings and report back. Runs on top of the official plugin or vshvedov/elephant-goldfish.
 - [paulpriyam/spec2pr](https://github.com/paulpriyam/spec2pr) - Claude Code plugin that takes a ticket or idea to a reviewed, tested PR: Spec Kit spec, zero-context spec test, agent team, checks in the real app and a live dashboard.
 - [jheo4/simple-agentic-workflow](https://github.com/jheo4/simple-agentic-workflow) - Lightweight `/saw-*` skills with isolated Goldfish subagents for small, verified diffs and read-only PR triage. Verified on Antigravity, Copilot and Claude Code.
+- [Beovulfo/herd-sdlc](https://github.com/Beovulfo/herd-sdlc) - Autopilot Claude Code plugin that uses EGM's Goldfish agents to review medium and high risk changes, and documents the gaps found running EGM unattended.
 - [roomi-fields/roomis-grillhouse](https://github.com/roomi-fields/roomis-grillhouse) - Claude Code framework where a "grill" settles the architecture, then fresh agents write tests and code and review them.
 - [Mgabr90/autonomous-delivery](https://github.com/Mgabr90/autonomous-delivery) - Autonomous plan, design-review, build, review and fix loop with fresh-eyes review and an independent gate.
 - [asteria-core/biome](https://github.com/asteria-core/biome) - Multi-agent software engineering ecosystem with Elephant, Goldfish, Beaver and Woodpecker roles.
@@ -301,6 +304,7 @@ Projects that build on the fresh-context review idea and add their own roles or 
 - [How Google's Elephant-Goldfish Model Revolutionises AI Coding Reliability](https://www.opensourceforu.com/2026/10/googles-elephant-goldfish-model-revolutionises-ai-coding-reliability/) - Open Source For You.
 - [Google Open-Sources the Elephant-Goldfish Model Plugin Its Engineers Use to Catch AI Coding Mistakes](https://www.linuxtoday.com/blog/google-open-sources-the-elephant-goldfish-model-plugin-its-engineers-use-to-catch-ai-coding-mistakes/) - Linux Today.
 - [Google AI Releases Elephant-Goldfish Model Plugin for Spec-First Coding](https://www.marktechpost.com/2026/11/08/google-elephant-goldfish-model-plugin-spec-review-coding-agents/) - MarkTechPost.
+- [Repository Radar PR#46](https://repositoryradar.substack.com/p/repository-radar-pr46) - Open source newsletter issue featuring EGM (Nov 25, 2026).
 - [Elephants, Goldfish and the New Golden Age of Software Engineering](https://www.i-programmer.info/news/145-mapping-a-gis/18932-elephants-goldfish-and-the-new-golden-age-of-software-engineering.html) - I Programmer coverage of Rensin's paper.
 
 ### Videos
@@ -313,6 +317,7 @@ Projects that build on the fresh-context review idea and add their own roles or 
 ### Courses and Exercises
 
 - [nicolas-found42/lessons](https://github.com/nicolas-found42/lessons) - Hands-on course with problems and solutions on a small webhook delivery project. Also available on [GitHub Pages](https://nicolas-found42.github.io/lessons/).
+- [Ricardo4guilar/Kiro-EMG](https://github.com/Ricardo4guilar/Kiro-EMG) - 🇪🇸 Step-by-step lab for learning how Kiro and EGM fit together while designing a small task CLI.
 
 ### Demos and Explainers
 
@@ -329,6 +334,9 @@ EGM is useful, but it isn't free or perfect. A full review starts 15 or more sub
 
 - [Exclude host instructions from Codex and Antigravity reviewers](https://github.com/google/elephant-goldfish-model/issues/237) - Open issue: on these agents, project files such as `AGENTS.md` still reach Goldfish reviewers. Claude Code reviewers start clean.
 - [Document review cost, duration, and plan limits](https://github.com/google/elephant-goldfish-model/issues/385) - Open issue asking for measured cost and time per review.
+- [Set a budget for review runs](https://github.com/google/elephant-goldfish-model/issues/528) - Open issue asking for a cost cap on review runs.
+- [After the approved spec: what checks the implementation?](https://github.com/google/elephant-goldfish-model/discussions/367) - Discussion on the gap after implementation: nothing in the flow runs the code against the spec. A proposal to [verify the implementation against approved designs](https://github.com/google/elephant-goldfish-model/pull/478) is open.
+- [Can't understand the Design Doc anymore](https://github.com/google/elephant-goldfish-model/discussions/563) - User report that repeated review passes made a design doc easier for AI to read than for its human author.
 - [Limit file access and parallelism during EGM reviews](https://github.com/google/elephant-goldfish-model/issues/262) - Hardening issue about which linked files reviewers read automatically. Fixed on Nov 20, 2026 by limiting bootstrap workers and scouts.
 - [EGM Lite design](https://github.com/google/elephant-goldfish-model/blob/main/docs/designs/lite.md) - Design for the lighter `egm-lite` skill: critique pause, short checklist, scoped execution, adversarial code review and a resolution gate. Merged on `main` on Nov 18, 2026, but not yet in a tagged release.
 
@@ -336,6 +344,8 @@ EGM is useful, but it isn't free or perfect. A full review starts 15 or more sub
 
 - [GitHub Issues](https://github.com/google/elephant-goldfish-model/issues) - Bug reports and feature requests.
 - [GitHub Discussions](https://github.com/google/elephant-goldfish-model/discussions) - Questions and ideas.
+- [What did EGM catch in your work?](https://github.com/google/elephant-goldfish-model/discussions/495) - Maintainer thread collecting real review findings and examples.
+- [A docs-only change, and three things EGM caught](https://github.com/google/elephant-goldfish-model/discussions/428) - Short field report from a Codex CLI run on a small change.
 - [Releases feed](https://github.com/google/elephant-goldfish-model/releases.atom) - Atom feed for new releases. You can also use Watch → Custom → Releases on GitHub.
 
 ## Related Concepts
