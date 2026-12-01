@@ -131,6 +131,7 @@ Community projects that bring EGM to other agents and harnesses. Unless a projec
 ### OpenCode
 
 - [AzadKshitij/opencode-egm](https://github.com/AzadKshitij/opencode-egm) - OpenCode V2 adapter that bundles the EGM skills and reviewer personas into one self-contained package.
+- [xMasterSolidx/opencode-egm](https://github.com/xMasterSolidx/opencode-egm) - Fork of AzadKshitij/opencode-egm resynced to upstream, with `egm-lite`, the newer reviewer persona and fixes for leftover host-specific wording.
 - [oli-nelson/EGM-OpenCode-V2](https://github.com/oli-nelson/EGM-OpenCode-V2) - Experimental OpenCode V2 plugin with the `egm` agent, read-only reviewers, skills and commands.
 - [notsatyarth/opencode-egm](https://github.com/notsatyarth/opencode-egm) - EGM plugin for OpenCode v2.
 - [jope35/opencode-egm](https://github.com/jope35/opencode-egm) - OpenCode plugin for the Elephant-Goldfish Model.
@@ -147,6 +148,7 @@ Community projects that bring EGM to other agents and harnesses. Unless a projec
 - [asolis87/gentle-goldfish](https://github.com/asolis87/gentle-goldfish) - Fresh-context review skills for Pi and Gentle Shell: comprehension, zoom-out and spec drift reports.
 - [luisdamora/pi-elephant-goldfish-model](https://github.com/luisdamora/pi-elephant-goldfish-model) - Community Pi package: your Pi session is the Elephant and fresh subagents act as Goldfish reviewers.
 - [sphinxcorp/pi-egm](https://github.com/sphinxcorp/pi-egm) - Pi package with an orchestrator that dispatches isolated reviewer personas and synthesizes their findings.
+- [jlorenzo681/thinkrail-egm](https://github.com/jlorenzo681/thinkrail-egm) - EGM reviews for ThinkRail, built on pi: Goldfish run in fresh, read-only child sessions, with review, review loop, resolve and drift report commands.
 
 ### Mistral Vibe
 
@@ -224,6 +226,7 @@ EGM combined with other spec-driven development (SDD) frameworks.
 - [jamartif/speckfish](https://github.com/jamartif/speckfish) - Headless Spec Kit and EGM orchestrator over the claude, copilot and codex CLIs, with per-run artifacts, a machine-readable verdict and exit codes for CI.
 - [schmouli/ai-sdlc](https://github.com/schmouli/ai-sdlc) - AI development lifecycle toolkit that combines Spec Kit, EGM and a knowledge graph, with telemetry for each PR and a dashboard.
 - [destor/egm-openspec](https://github.com/destor/egm-openspec) - OpenSpec skills: fresh-context reviewers check the spec, then each task runs through a coder, reviewer and approval gate. Mainly targets Copilot.
+- [macndesign/egm-openspec](https://github.com/macndesign/egm-openspec) - 🇧🇷 Claude Code prototype where OpenSpec is the only source of truth and EGM reviewers only review, with per-project language settings.
 
 ## Tools and Utilities
 
@@ -257,6 +260,7 @@ Projects that build on the fresh-context review idea and add their own roles or 
 - [paulpriyam/spec2pr](https://github.com/paulpriyam/spec2pr) - Claude Code plugin that takes a ticket or idea to a reviewed, tested PR: Spec Kit spec, zero-context spec test, agent team, checks in the real app and a live dashboard.
 - [jheo4/simple-agentic-workflow](https://github.com/jheo4/simple-agentic-workflow) - Lightweight `/saw-*` skills with isolated Goldfish subagents for small, verified diffs and read-only PR triage. Verified on Antigravity, Copilot and Claude Code.
 - [Beovulfo/herd-sdlc](https://github.com/Beovulfo/herd-sdlc) - Autopilot Claude Code plugin that uses EGM's Goldfish agents to review medium and high risk changes, and documents the gaps found running EGM unattended.
+- [shubhmjain30/dev-forge](https://github.com/shubhmjain30/dev-forge) - Four-stage pipeline for Claude Code and Antigravity: Elephant architect, parallel builds in worktrees, blind QA and two Goldfish code reviewers.
 - [roomi-fields/roomis-grillhouse](https://github.com/roomi-fields/roomis-grillhouse) - Claude Code framework where a "grill" settles the architecture, then fresh agents write tests and code and review them.
 - [Mgabr90/autonomous-delivery](https://github.com/Mgabr90/autonomous-delivery) - Autonomous plan, design-review, build, review and fix loop with fresh-eyes review and an independent gate.
 - [asteria-core/biome](https://github.com/asteria-core/biome) - Multi-agent software engineering ecosystem with Elephant, Goldfish, Beaver and Woodpecker roles.
@@ -294,6 +298,8 @@ Projects that build on the fresh-context review idea and add their own roles or 
 - [EGM Plugin: Installation in Claude Code and Codex, Workflow, and Use Cases](https://smartscope.blog/en/blog/elephant-goldfish-model-egm-plugin-installation-claude-code-2026/) - SmartScope install guide.
 - [The Elephant-Goldfish Model: Why the AI That Knows Least Reviews Best](https://towardsai.com/p/machine-learning/the-elephant-goldfish-model-why-the-ai-that-knows-least-reviews-best) - Towards AI deep dive.
 - [EGM: Design and Review Skills for AI Coding Agents](https://www.beri.net/learning/google-elephant-goldfish-model-egm-docs) - Beri learning page.
+- [Elephant-Goldfish Model Review: Google's Spec Review Plugin](https://andrew.ooo/posts/elephant-goldfish-model-review-google-agent-design-review/) - Andrew.ooo review of the plugin.
+- [Elephant-Goldfish Model 플러그인, 코딩 에이전트가 코드 전에 설계를 먼저 검토받게 한다](https://tilnote.io/pages/6af0617be3e9d8e16789c37d) - 🇰🇷 Korean overview that notes the performance claims are not yet independently verified.
 - [caleonardo/egm-ganular-steps](https://github.com/caleonardo/egm-ganular-steps) - A granular, manual step-by-step way to apply EGM with any chat tool and no plugins, with a diagram.
 - [sou350121/Agent-Playbook](https://github.com/sou350121/Agent-Playbook) - 🇨🇳 Chinese engineering playbook for AI agents, with a theory module on EGM subagents.
 
@@ -304,6 +310,7 @@ Projects that build on the fresh-context review idea and add their own roles or 
 - [How Google's Elephant-Goldfish Model Revolutionises AI Coding Reliability](https://www.opensourceforu.com/2026/10/googles-elephant-goldfish-model-revolutionises-ai-coding-reliability/) - Open Source For You.
 - [Google Open-Sources the Elephant-Goldfish Model Plugin Its Engineers Use to Catch AI Coding Mistakes](https://www.linuxtoday.com/blog/google-open-sources-the-elephant-goldfish-model-plugin-its-engineers-use-to-catch-ai-coding-mistakes/) - Linux Today.
 - [Google AI Releases Elephant-Goldfish Model Plugin for Spec-First Coding](https://www.marktechpost.com/2026/11/08/google-elephant-goldfish-model-plugin-spec-review-coding-agents/) - MarkTechPost.
+- [Google Open-Sources Elephant-Goldfish: Specs Must Survive a Zero-Context Critic](https://the-agent-report.com/2026/10/google-elephant-goldfish-spec-driven-development/) - The Agent Report.
 - [Repository Radar PR#46](https://repositoryradar.substack.com/p/repository-radar-pr46) - Open source newsletter issue featuring EGM (Nov 25, 2026).
 - [Elephants, Goldfish and the New Golden Age of Software Engineering](https://www.i-programmer.info/news/145-mapping-a-gis/18932-elephants-goldfish-and-the-new-golden-age-of-software-engineering.html) - I Programmer coverage of Rensin's paper.
 
@@ -331,6 +338,7 @@ Projects that build on the fresh-context review idea and add their own roles or 
 ### Limitations and Critiques
 
 EGM is useful, but it isn't free or perfect. A full review starts 15 or more subagent runs, so token cost is the most common complaint. Fresh context is also not the same as independent thinking when every reviewer runs on the same model. The official FAQ above and the sateesh2020 experiment under Demos are good starting points.
+- [The Elephant-Goldfish Model for software design review: what a fresh reviewer can see](https://arxiv.org/abs/2611.32668) - arXiv study (Nov 24, 2026) on 47 design docs with seeded defects. A reviewer given the drafting conversation caught far more omitted decisions (94.8% vs 62.4%). In document-only runs, the five-stage review took about five times longer than one reviewer, and its estimated recall was lower.
 
 - [Exclude host instructions from Codex and Antigravity reviewers](https://github.com/google/elephant-goldfish-model/issues/237) - Open issue: on these agents, project files such as `AGENTS.md` still reach Goldfish reviewers. Claude Code reviewers start clean.
 - [Document review cost, duration, and plan limits](https://github.com/google/elephant-goldfish-model/issues/385) - Open issue asking for measured cost and time per review.
