@@ -338,8 +338,8 @@ Projects that build on the fresh-context review idea and add their own roles or 
 ### Limitations and Critiques
 
 EGM is useful, but it isn't free or perfect. A full review starts 15 or more subagent runs, so token cost is the most common complaint. Fresh context is also not the same as independent thinking when every reviewer runs on the same model. The official FAQ above and the sateesh2020 experiment under Demos are good starting points.
-- [The Elephant-Goldfish Model for software design review: what a fresh reviewer can see](https://arxiv.org/abs/2611.32668) - arXiv study (Nov 24, 2026) on 47 design docs with seeded defects. A reviewer given the drafting conversation caught far more omitted decisions (94.8% vs 62.4%). In document-only runs, the five-stage review took about five times longer than one reviewer, and its estimated recall was lower.
 
+- [The Elephant-Goldfish Model for software design review: what a fresh reviewer can see](https://arxiv.org/abs/2611.32668) - arXiv study (Nov 24, 2026) on 47 design docs with seeded defects. A reviewer given the drafting conversation caught far more omitted decisions (94.8% vs 62.4%). In document-only runs, the five-stage review took about five times longer than one reviewer, and its estimated recall was lower.
 - [Exclude host instructions from Codex and Antigravity reviewers](https://github.com/google/elephant-goldfish-model/issues/237) - Open issue: on these agents, project files such as `AGENTS.md` still reach Goldfish reviewers. Claude Code reviewers start clean.
 - [Document review cost, duration, and plan limits](https://github.com/google/elephant-goldfish-model/issues/385) - Open issue asking for measured cost and time per review.
 - [Set a budget for review runs](https://github.com/google/elephant-goldfish-model/issues/528) - Open issue asking for a cost cap on review runs.
