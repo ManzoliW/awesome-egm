@@ -62,7 +62,7 @@
   - [Windsurf support design](https://github.com/google/elephant-goldfish-model/blob/main/docs/designs/windsurf_support.md) - Experimental Windsurf (Devin Desktop) adapter and its recorded test evidence.
   - [FAQ](https://github.com/google/elephant-goldfish-model/blob/main/docs/faq.md) - Alternatives, review bottlenecks, velocity and other common questions.
   - [Muse integration](https://github.com/google/elephant-goldfish-model/blob/main/docs/muse.md) - Installing and running EGM in Muse.
-  - [Releases](https://github.com/google/elephant-goldfish-model/releases) - Version history and changelogs. The latest release is v0.1.1 (Nov 6, 2026).
+  - [Releases](https://github.com/google/elephant-goldfish-model/releases) - Version history and changelogs. The latest release is v0.2.0 (Dec 4, 2026), which adds `egm-lite` to every package and an `egm-in-chat` skill for ChatGPT that needs no shell or repository.
   - [ChatGPT plugin listing](https://chatgpt.com/plugins/plugins_6aeb90f47ec88191a3c107e01d3eb357) - Published EGM plugin for the ChatGPT and Codex desktop apps.
 - [Introducing the Elephant-Goldfish Model plugin](https://opensource.googleblog.com/2026/10/introducing-elephant-goldfish-model-plugin.html) - Google Open Source Blog launch post (Oct 22, 2026).
 
@@ -149,6 +149,8 @@ Community projects that bring EGM to other agents and harnesses. Unless a projec
 - [luisdamora/pi-elephant-goldfish-model](https://github.com/luisdamora/pi-elephant-goldfish-model) - Community Pi package: your Pi session is the Elephant and fresh subagents act as Goldfish reviewers.
 - [sphinxcorp/pi-egm](https://github.com/sphinxcorp/pi-egm) - Pi package with an orchestrator that dispatches isolated reviewer personas and synthesizes their findings.
 - [jlorenzo681/thinkrail-egm](https://github.com/jlorenzo681/thinkrail-egm) - EGM reviews for ThinkRail, built on pi: Goldfish run in fresh, read-only child sessions, with review, review loop, resolve and drift report commands.
+- [letitbevi/pi-egm](https://github.com/letitbevi/pi-egm) - Pi package with the eight upstream skills and an `egm_review` tool for fresh, read-only reviewers that works alongside any existing `subagent` tool. Published on npm as `pi-egm`.
+- [dei03236/pi-egm](https://github.com/dei03236/pi-egm) - Pi extension kept in sync with upstream v0.2.0 personas. Reviewers run as in-memory sessions with no chat history, and no separate subagent extension is needed. Published on npm as `@tklu/pi-egm`.
 
 ### Mistral Vibe
 
@@ -227,6 +229,8 @@ EGM combined with other spec-driven development (SDD) frameworks.
 - [schmouli/ai-sdlc](https://github.com/schmouli/ai-sdlc) - AI development lifecycle toolkit that combines Spec Kit, EGM and a knowledge graph, with telemetry for each PR and a dashboard.
 - [destor/egm-openspec](https://github.com/destor/egm-openspec) - OpenSpec skills: fresh-context reviewers check the spec, then each task runs through a coder, reviewer and approval gate. Mainly targets Copilot.
 - [macndesign/egm-openspec](https://github.com/macndesign/egm-openspec) - 🇧🇷 Claude Code prototype where OpenSpec is the only source of truth and EGM reviewers only review, with per-project language settings.
+- [ksachdeva/spec-kit-extensions](https://github.com/ksachdeva/spec-kit-extensions) - EGM as a [Spec Kit](https://github.com/github/spec-kit) extension with `speckit.egm.*` commands, plus an optional OpenCode subagent preset.
+- [subhash-arabhi/bridge-spec](https://github.com/subhash-arabhi/bridge-spec) - One skill for Claude Code and Cursor: OpenSpec decides what to build, trimmed Superpowers methods decide how, and EGM is used only for very large designs.
 
 ## Tools and Utilities
 
@@ -251,6 +255,7 @@ EGM applied outside ordinary software specs, often through `egm-review-loop` wit
 - [Amz34/wire-pid-kg](https://github.com/Amz34/wire-pid-kg) - 🏭 Turns P&ID process diagrams into a queryable knowledge graph. An Elephant extracts and a zero-context Goldfish swarm reviews.
 - [scottbrowncpa-creator/ci-public](https://github.com/scottbrowncpa-creator/ci-public) - 🏫 Claude Code plugin with plain-language writing skills and blind Goldfish reviewers for school finance work. Three agents are adapted from EGM.
 - [PaulBratslavsky/strapi-product-egm](https://github.com/PaulBratslavsky/strapi-product-egm) - Plan a Strapi product. Adds fresh-context reviews to the strapi-product-builder interview.
+- [FRHub/Zigrate](https://github.com/FRHub/Zigrate) - ⚡ Skill and Python CLI that plans migrations of measured hot code to Zig and WASM, gated by Goldfish verdicts and size and memory budgets.
 
 ## Inspired by EGM
 
@@ -264,6 +269,8 @@ Projects that build on the fresh-context review idea and add their own roles or 
 - [roomi-fields/roomis-grillhouse](https://github.com/roomi-fields/roomis-grillhouse) - Claude Code framework where a "grill" settles the architecture, then fresh agents write tests and code and review them.
 - [Mgabr90/autonomous-delivery](https://github.com/Mgabr90/autonomous-delivery) - Autonomous plan, design-review, build, review and fix loop with fresh-eyes review and an independent gate.
 - [asteria-core/biome](https://github.com/asteria-core/biome) - Multi-agent software engineering ecosystem with Elephant, Goldfish, Beaver and Woodpecker roles.
+- [saibhaskerraju/software-factory](https://github.com/saibhaskerraju/software-factory) - Starts where EGM stops: an approved EGM spec goes through planner, tester, coder and reviewer subagents in Claude Code and ends as a pull request.
+- [raphaelbalbinot/aegis-harness](https://github.com/raphaelbalbinot/aegis-harness) - Multi-agent harness with two cold Goldfish gates, one on the plan and one on the diff. A commit hook blocks commits until a fresh-context review is verified.
 
 ## Learning Resources
 
@@ -299,6 +306,9 @@ Projects that build on the fresh-context review idea and add their own roles or 
 - [The Elephant-Goldfish Model: Why the AI That Knows Least Reviews Best](https://towardsai.com/p/machine-learning/the-elephant-goldfish-model-why-the-ai-that-knows-least-reviews-best) - Towards AI deep dive.
 - [EGM: Design and Review Skills for AI Coding Agents](https://www.beri.net/learning/google-elephant-goldfish-model-egm-docs) - Beri learning page.
 - [Elephant-Goldfish Model Review: Google's Spec Review Plugin](https://andrew.ooo/posts/elephant-goldfish-model-review-google-agent-design-review/) - Andrew.ooo review of the plugin.
+- [Google's Elephant-Goldfish Model: A Free Plugin That Has AI Review Your Software Design Before the Code](https://origami.sa/en/blog/google-elephant-goldfish-model/) - Origami overview (Nov 27, 2026).
+- [Elephant Goldfish Model (EGM): What It Is, How to Install](https://reposquare.com/elephant-goldfish-model-plugin/) - RepoSquare explainer and install guide.
+- [What Is the Elephant-Goldfish Model for AI Coding?](https://www.mindstudio.ai/blog/egm-design-first-coding-workflow-explained/) - Second MindStudio piece, on the design-first workflow (Nov 24, 2026).
 - [Elephant-Goldfish Model 플러그인, 코딩 에이전트가 코드 전에 설계를 먼저 검토받게 한다](https://tilnote.io/pages/6af0617be3e9d8e16789c37d) - 🇰🇷 Korean overview that notes the performance claims are not yet independently verified.
 - [caleonardo/egm-ganular-steps](https://github.com/caleonardo/egm-ganular-steps) - A granular, manual step-by-step way to apply EGM with any chat tool and no plugins, with a diagram.
 - [sou350121/Agent-Playbook](https://github.com/sou350121/Agent-Playbook) - 🇨🇳 Chinese engineering playbook for AI agents, with a theory module on EGM subagents.
@@ -333,6 +343,7 @@ Projects that build on the fresh-context review idea and add their own roles or 
 - [sateesh2020/egm-goldfish-experiment](https://github.com/sateesh2020/egm-goldfish-experiment) - Reproducible experiment: a toy codebase and a design doc with seven planted flaws, testing whether zero-context Goldfish reviews catch more than a same-context review.
 - [Jayaprakash8887/elephant-goldfish-trial](https://github.com/Jayaprakash8887/elephant-goldfish-trial) - Full record of using EGM to design and build a real Spring Boot and Keycloak admin module from a PRD.
 - [neuralmind-ai/eg-demo](https://github.com/neuralmind-ai/eg-demo) - Demo of the elephant-goldfish method.
+- [DrAdamRoe/guitar-tuner-elephant-goldfish](https://github.com/DrAdamRoe/guitar-tuner-elephant-goldfish) - iPhone guitar tuner designed with EGM. The repo keeps the concepts brief, draft and every review report next to the approved design.
 - [rodolfochicone/egm-skills-map](https://github.com/rodolfochicone/egm-skills-map) - 🇧🇷 Interactive map of the EGM plugin skills for Claude Code.
 
 ### Limitations and Critiques
