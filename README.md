@@ -177,6 +177,7 @@ Community projects that bring EGM to other agents and harnesses. Unless a projec
 - [willbohn/hermes-egm](https://github.com/willbohn/hermes-egm) - Design reviews for Hermes Agent, with fresh-context, tool-free reviewers and checked citations.
 - [Carlosdev-cod/HermesFish](https://github.com/Carlosdev-cod/HermesFish) - 🇪🇸 Hermes Agent plugin for design, review and drift detection. Also targets Claude Code, Codex and Antigravity.
 - [raffieeey/egm-hermes](https://github.com/raffieeey/egm-hermes) - Hermes Agent port with all eight skills, ten reviewer personas and five document standards, with the review pipeline built into the plugin.
+- [Olewol/hermes-egm](https://github.com/Olewol/hermes-egm) - One small Hermes Agent skill, autonomous by default, that stops agents from working from stale plans, keeps plan status tags up to date and runs fresh-context reviews. Works with Hermes Kanban cards.
 
 ### Other Harnesses and Installers
 
@@ -230,6 +231,7 @@ EGM combined with other spec-driven development (SDD) frameworks.
 - [destor/egm-openspec](https://github.com/destor/egm-openspec) - OpenSpec skills: fresh-context reviewers check the spec, then each task runs through a coder, reviewer and approval gate. Mainly targets Copilot.
 - [macndesign/egm-openspec](https://github.com/macndesign/egm-openspec) - 🇧🇷 Claude Code prototype where OpenSpec is the only source of truth and EGM reviewers only review, with per-project language settings.
 - [ksachdeva/spec-kit-extensions](https://github.com/ksachdeva/spec-kit-extensions) - EGM as a [Spec Kit](https://github.com/github/spec-kit) extension with `speckit.egm.*` commands, plus an optional OpenCode subagent preset.
+- [Royal2005-coder/oh-my-anti](https://github.com/Royal2005-coder/oh-my-anti) - Antigravity (`agy`) harness that combines Spec Kit commands with the EGM skills, reviewer personas and document standards, plus a task ledger.
 - [subhash-arabhi/bridge-spec](https://github.com/subhash-arabhi/bridge-spec) - One skill for Claude Code and Cursor: OpenSpec decides what to build, trimmed Superpowers methods decide how, and EGM is used only for very large designs.
 
 ## Tools and Utilities
@@ -271,6 +273,8 @@ Projects that build on the fresh-context review idea and add their own roles or 
 - [asteria-core/biome](https://github.com/asteria-core/biome) - Multi-agent software engineering ecosystem with Elephant, Goldfish, Beaver and Woodpecker roles.
 - [saibhaskerraju/software-factory](https://github.com/saibhaskerraju/software-factory) - Starts where EGM stops: an approved EGM spec goes through planner, tester, coder and reviewer subagents in Claude Code and ends as a pull request.
 - [raphaelbalbinot/aegis-harness](https://github.com/raphaelbalbinot/aegis-harness) - Multi-agent harness with two cold Goldfish gates, one on the plan and one on the diff. A commit hook blocks commits until a fresh-context review is verified.
+- [AdventurersDev/delegate-executors](https://github.com/AdventurersDev/delegate-executors) - Claude skill that plans and hands coding to the Codex and Antigravity CLIs. A fresh run from the other vendor then reviews the result as a Goldfish.
+- [takboo/prod-skills](https://github.com/takboo/prod-skills) - Agent Skills for long-lived production repos. Authoritative docs are written for a zero-history Goldfish reader, and the skills add drift checks and isolated external reviews.
 
 ## Learning Resources
 
@@ -310,6 +314,7 @@ Projects that build on the fresh-context review idea and add their own roles or 
 - [Elephant Goldfish Model (EGM): What It Is, How to Install](https://reposquare.com/elephant-goldfish-model-plugin/) - RepoSquare explainer and install guide.
 - [What Is the Elephant-Goldfish Model for AI Coding?](https://www.mindstudio.ai/blog/egm-design-first-coding-workflow-explained/) - Second MindStudio piece, on the design-first workflow (Nov 24, 2026).
 - [Elephant-Goldfish Model 플러그인, 코딩 에이전트가 코드 전에 설계를 먼저 검토받게 한다](https://tilnote.io/pages/6af0617be3e9d8e16789c37d) - 🇰🇷 Korean overview that notes the performance claims are not yet independently verified.
+- [用大象設計，用金魚審查：讀懂 Google 開源的 Elephant-Goldfish Model，並把它套進自己的專案](https://paulfun.net/articles/396) - 🇹🇼 PaulFun walkthrough of EGM and how to apply it to your own project (Nov 25, 2026).
 - [caleonardo/egm-ganular-steps](https://github.com/caleonardo/egm-ganular-steps) - A granular, manual step-by-step way to apply EGM with any chat tool and no plugins, with a diagram.
 - [sou350121/Agent-Playbook](https://github.com/sou350121/Agent-Playbook) - 🇨🇳 Chinese engineering playbook for AI agents, with a theory module on EGM subagents.
 
