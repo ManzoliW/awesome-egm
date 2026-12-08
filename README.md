@@ -138,6 +138,7 @@ Community projects that bring EGM to other agents and harnesses. Unless a projec
 - [MaxiGP0/egm-opencode](https://github.com/MaxiGP0/egm-opencode) - Unofficial OpenCode V2 adapter that ships a pinned copy of the upstream skills. README in English and Spanish.
 - [sphinxcorp/opencode-egm](https://github.com/sphinxcorp/opencode-egm) - OpenCode V2 plugin with an `egm` orchestrator agent, eight read-only Goldfish reviewers and seven slash commands.
 - [JoCGM09/egm-es-opencode](https://github.com/JoCGM09/egm-es-opencode) - 🇪🇸 Minimal Spanish version for OpenCode with four Goldfish reviewers: architecture, UX/UI, security and tests.
+- [almazid-shisir/opencode-egm](https://github.com/almazid-shisir/opencode-egm) - Unofficial OpenCode V2 plugin with vendored upstream skills and fresh-context Goldfish reviewers, installed with one `opencode plugin add` command.
 
 ### Pi Coding Agent
 
@@ -275,6 +276,7 @@ Projects that build on the fresh-context review idea and add their own roles or 
 - [raphaelbalbinot/aegis-harness](https://github.com/raphaelbalbinot/aegis-harness) - Multi-agent harness with two cold Goldfish gates, one on the plan and one on the diff. A commit hook blocks commits until a fresh-context review is verified.
 - [AdventurersDev/delegate-executors](https://github.com/AdventurersDev/delegate-executors) - Claude skill that plans and hands coding to the Codex and Antigravity CLIs. A fresh run from the other vendor then reviews the result as a Goldfish.
 - [takboo/prod-skills](https://github.com/takboo/prod-skills) - Agent Skills for long-lived production repos. Authoritative docs are written for a zero-history Goldfish reader, and the skills add drift checks and isolated external reviews.
+- [weslien/dsh-bvp](https://github.com/weslien/dsh-bvp) - DeepSeek Harness plugins for a single request loop: triage, split into a task graph, dispatch to Elephant and Goldfish models, run code in a gVisor sandbox and verify against the original request.
 
 ## Learning Resources
 
@@ -315,6 +317,9 @@ Projects that build on the fresh-context review idea and add their own roles or 
 - [What Is the Elephant-Goldfish Model for AI Coding?](https://www.mindstudio.ai/blog/egm-design-first-coding-workflow-explained/) - Second MindStudio piece, on the design-first workflow (Nov 24, 2026).
 - [Elephant-Goldfish Model 플러그인, 코딩 에이전트가 코드 전에 설계를 먼저 검토받게 한다](https://tilnote.io/pages/6af0617be3e9d8e16789c37d) - 🇰🇷 Korean overview that notes the performance claims are not yet independently verified.
 - [用大象設計，用金魚審查：讀懂 Google 開源的 Elephant-Goldfish Model，並把它套進自己的專案](https://paulfun.net/articles/396) - 🇹🇼 PaulFun walkthrough of EGM and how to apply it to your own project (Nov 25, 2026).
+- [The Elephant-Goldfish Model: Design Is the New Code](https://apurvkhare.com/articles/ai/elephant-goldfish-model/) - Apurv Khare essay on the model (Oct 23, 2026).
+- [Elephant Goldfish model: Google's spec-driven development method next to Spec Kit, OpenSpec and AGENTS.md](https://stackness.dev/blog/elephant-goldfish-model-spec-driven-development-vs-spec-kit-openspec) - Stackness comparison of EGM with other spec-driven tools (Oct 27, 2026).
+- [Elephant Goldfish Model: What It Is and How to Use It](https://goremy.ai/blog/articles/elephant-gold-fish) - Second Remy piece, on the method itself rather than the plugin install (Nov 25, 2026).
 - [caleonardo/egm-ganular-steps](https://github.com/caleonardo/egm-ganular-steps) - A granular, manual step-by-step way to apply EGM with any chat tool and no plugins, with a diagram.
 - [sou350121/Agent-Playbook](https://github.com/sou350121/Agent-Playbook) - 🇨🇳 Chinese engineering playbook for AI agents, with a theory module on EGM subagents.
 
@@ -328,6 +333,7 @@ Projects that build on the fresh-context review idea and add their own roles or 
 - [Google Open-Sources Elephant-Goldfish: Specs Must Survive a Zero-Context Critic](https://the-agent-report.com/2026/10/google-elephant-goldfish-spec-driven-development/) - The Agent Report.
 - [Repository Radar PR#46](https://repositoryradar.substack.com/p/repository-radar-pr46) - Open source newsletter issue featuring EGM (Nov 25, 2026).
 - [Elephants, Goldfish and the New Golden Age of Software Engineering](https://www.i-programmer.info/news/145-mapping-a-gis/18932-elephants-goldfish-and-the-new-golden-age-of-software-engineering.html) - I Programmer coverage of Rensin's paper.
+- [The Elephant & Goldfish Model](https://www.linkedin.com/posts/google-for-startups_looks-great-clean-and-scalable-thats-activity-7535752537745055744-xOG1) - Google for Startups LinkedIn post (Dec 7, 2026) that summarizes the four steps (Elephant, Goldfish, swarm review, drift gate). The model was also shared with attendees of Google for Startups Immersion EMEA, run with Antler.
 
 ### Videos
 
@@ -340,6 +346,7 @@ Projects that build on the fresh-context review idea and add their own roles or 
 
 - [nicolas-found42/lessons](https://github.com/nicolas-found42/lessons) - Hands-on course with problems and solutions on a small webhook delivery project. Also available on [GitHub Pages](https://nicolas-found42.github.io/lessons/).
 - [Ricardo4guilar/Kiro-EMG](https://github.com/Ricardo4guilar/Kiro-EMG) - 🇪🇸 Step-by-step lab for learning how Kiro and EGM fit together while designing a small task CLI.
+- [danielmnunes/egm-learn](https://github.com/danielmnunes/egm-learn) - 🇧🇷 Hands-on lab for EGM v0.2.0 with the Antigravity CLI on a Java 25, Spring Boot and Gradle orders project, with guided missions.
 
 ### Demos and Explainers
 
