@@ -219,6 +219,7 @@ Projects that ship EGM next to other skill packs so you install everything at on
 
 - [claudemods/context-forge](https://github.com/claudemods/context-forge) - One Claude Code plugin with 21 skills, including the EGM design and review skills, behind a single `/context-forge:forge` router.
 - [thanhNt16/omp-precision-stack](https://github.com/thanhNt16/omp-precision-stack) - One-command installer for Oh My Pi that symlinks the vshvedov Elephant/Goldfish skills alongside Matt Pocock's skills, pstack and Superpowers.
+- [Ralphsik/quality-engine](https://github.com/Ralphsik/quality-engine) - Five-skill suite for Antigravity, Claude Code, Gemini CLI and Codex that combines EGM spec review with Superpowers discipline, plus pre-production audits checked by zero-memory Goldfish.
 
 ## Spec-Driven Development Integrations
 
@@ -241,6 +242,7 @@ EGM combined with other spec-driven development (SDD) frameworks.
 - [Dimoncelli/cold-jury](https://github.com/Dimoncelli/cold-jury) - Zero-dependency Node.js CLI with a cross-CLI review gate inspired by EGM. It runs sterile, hostile reviews to catch bugs the authoring agent would agree with.
 - [arcobaleno64/seven-sec](https://github.com/arcobaleno64/seven-sec) - Stateless pre-commit git-diff gate. A zero-context Goldfish reviewer (Antigravity or Codex) blocks bugs, security issues and drift.
 - [msp-blip/egm-knoepfe](https://github.com/msp-blip/egm-knoepfe) - 🇩🇪 Button bar above the Claude Code input for the EGM commands, with an explanation on hover.
+- [arm-pz/economize-swarm](https://github.com/arm-pz/economize-swarm) - Agent skill that pins Goldfish reviewers to cheaper models (`haiku`, `flash`) at low effort, shares one context packet between them, and reports the saving after each run.
 
 ## Domain-Specific Applications
 
@@ -341,6 +343,7 @@ Projects that build on the fresh-context review idea and add their own roles or 
 - [Google Just Open Sourced Its AI Coding Secret: Elephant Goldfish Model](https://www.youtube.com/watch?v=6zQ2xIXpLa8) - Overview of the plugin and spec-driven development with coding agents.
 - [O novo jeito de programar com IA que o Google usa, agora no Claude Code](https://www.youtube.com/watch?v=niRV-yuu5q4) - 🇧🇷 EGM with Claude Code, in Portuguese.
 - [Elephant Goldfish Modelとは？ AIの設計を別の視点で見直すGoogleの手法](https://www.youtube.com/watch?v=jZJltc_vjUA) - 🇯🇵 Podcast episode on reviewing a design before implementation, in Japanese.
+- [What is the Elephant-Goldfish Model (EGM)? Fresh-eyes AI review for specs and code](https://www.youtube.com/watch?v=6P1polyfAqM) - About one minute, from Google Cloud Tech (Nov 18, 2026).
 
 ### Courses and Exercises
 
@@ -363,6 +366,7 @@ Projects that build on the fresh-context review idea and add their own roles or 
 EGM is useful, but it isn't free or perfect. A full review starts 15 or more subagent runs, so token cost is the most common complaint. Fresh context is also not the same as independent thinking when every reviewer runs on the same model. The official FAQ above and the sateesh2020 experiment under Demos are good starting points.
 
 - [The Elephant-Goldfish Model for software design review: what a fresh reviewer can see](https://arxiv.org/abs/2611.32668) - arXiv study (Nov 24, 2026) on 47 design docs with seeded defects. A reviewer given the drafting conversation caught far more omitted decisions (94.8% vs 62.4%). In document-only runs, the five-stage review took about five times longer than one reviewer, and its estimated recall was lower.
+- [Harshsoni-anlt/elephant-goldfish-trial](https://github.com/Harshsoni-anlt/elephant-goldfish-trial) - Pre-registered single-document test of EGM v0.2.0 against one cold-read critic on the same model. EGM took about 4.7 times as long and cost about 6 times as much ($3.45 against $0.57), and gave one deduplicated action list. All raw outputs are published.
 - [Exclude host instructions from Codex and Antigravity reviewers](https://github.com/google/elephant-goldfish-model/issues/237) - Open issue: on these agents, project files such as `AGENTS.md` still reach Goldfish reviewers. Claude Code reviewers start clean.
 - [Document review cost, duration, and plan limits](https://github.com/google/elephant-goldfish-model/issues/385) - Open issue asking for measured cost and time per review.
 - [Set a budget for review runs](https://github.com/google/elephant-goldfish-model/issues/528) - Open issue asking for a cost cap on review runs.
