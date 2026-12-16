@@ -190,6 +190,7 @@ Community projects that bring EGM to other agents and harnesses. Unless a projec
 - [mcorreiam/egm-herdr](https://github.com/mcorreiam/egm-herdr) - 🇧🇷 Adapter for the Herdr terminal multiplexer. Goldfish reviewers run as fresh panes with OpenCode and Antigravity, with a model matrix per role.
 - [a1computerinc2026/rea-goldfish-android-arm64](https://github.com/a1computerinc2026/rea-goldfish-android-arm64) - Runs EGM, together with a reverse-engineering toolkit, on an Android arm64 phone through Termux.
 - [garrettparris/paseo-swarm-board](https://github.com/garrettparris/paseo-swarm-board) - Paseo plugin: plan with EGM, then run a team of agents on a shared board with a model per role and independent verification.
+- [davindakhrisna/modular-egm](https://github.com/davindakhrisna/modular-egm) - Drop-in EGM harness for Codex, Claude Code and Antigravity. A launcher opens a Nix devShell with Playwright MCP and AST search tools, adds the EGM rules to `AGENTS.md` for the session only, and assigns a cheaper model tier to lighter reviewers.
 
 ## Independent Implementations and Skill Packs
 
@@ -205,6 +206,7 @@ Takes on the Elephant/Goldfish pattern that don't depend on Google's plugin.
 - [chienweiluo/eg-skills](https://github.com/chienweiluo/eg-skills) - A personal Elephant/Goldfish engineering workflow.
 - [Demon1110/egm-elephant-goldfish-review](https://github.com/Demon1110/egm-elephant-goldfish-review) - 🇨🇳 Design-review workflow skill with a zero-context, read-only Goldfish, for system designs, requirements and product plans.
 - [kellymarvelsa/revision-pez-dorado](https://github.com/kellymarvelsa/revision-pez-dorado) - 🇪🇸 Claude Code skill that reviews specs against code, and standalone documents, with zero-context subagents.
+- [fishtvlvoe/skill-egm](https://github.com/fishtvlvoe/skill-egm) - 🇹🇼 Single-file EGM skill in Traditional Chinese, covering the Elephant and Goldfish roles and a five-stage Goldfish review.
 
 ## Forks and Extended Workflows
 
@@ -334,6 +336,7 @@ Projects that build on the fresh-context review idea and add their own roles or 
 - [Google AI Releases Elephant-Goldfish Model Plugin for Spec-First Coding](https://www.marktechpost.com/2026/11/08/google-elephant-goldfish-model-plugin-spec-review-coding-agents/) - MarkTechPost.
 - [Google Open-Sources Elephant-Goldfish: Specs Must Survive a Zero-Context Critic](https://the-agent-report.com/2026/10/google-elephant-goldfish-spec-driven-development/) - The Agent Report.
 - [Repository Radar PR#46](https://repositoryradar.substack.com/p/repository-radar-pr46) - Open source newsletter issue featuring EGM (Nov 25, 2026).
+- [Google's Elephant-Goldfish Model Stops Coding Agents from Inheriting Their Own Blind Spots](https://alphasignal.ai/news/google-s-elephant-goldfish-model-stops-coding-agents-from-inheriting-their-own) - AlphaSignal news summary (Oct 28, 2026).
 - [Elephants, Goldfish and the New Golden Age of Software Engineering](https://www.i-programmer.info/news/145-mapping-a-gis/18932-elephants-goldfish-and-the-new-golden-age-of-software-engineering.html) - I Programmer coverage of Rensin's paper.
 - [The Elephant & Goldfish Model](https://www.linkedin.com/posts/google-for-startups_looks-great-clean-and-scalable-thats-activity-7535752537745055744-xOG1) - Google for Startups LinkedIn post (Dec 7, 2026) that summarizes the four steps (Elephant, Goldfish, swarm review, drift gate). The model was also shared with attendees of Google for Startups Immersion EMEA, run with Antler.
 
