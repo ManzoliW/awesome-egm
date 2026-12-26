@@ -150,6 +150,7 @@ Community projects that bring EGM to other agents and harnesses. Unless a projec
 - [luisdamora/pi-elephant-goldfish-model](https://github.com/luisdamora/pi-elephant-goldfish-model) - Community Pi package: your Pi session is the Elephant and fresh subagents act as Goldfish reviewers.
 - [sphinxcorp/pi-egm](https://github.com/sphinxcorp/pi-egm) - Pi package with an orchestrator that dispatches isolated reviewer personas and synthesizes their findings.
 - [jlorenzo681/thinkrail-egm](https://github.com/jlorenzo681/thinkrail-egm) - EGM reviews for ThinkRail, built on pi: Goldfish run in fresh, read-only child sessions, with review, review loop, resolve and drift report commands.
+- [Uwith/egm-omp](https://github.com/Uwith/egm-omp) - 🇨🇳 Unofficial Oh My Pi (`omp`) mirror that tracks upstream and auto-patches it to install with `omp plugin install`, leaving the skill text unchanged.
 - [letitbevi/pi-egm](https://github.com/letitbevi/pi-egm) - Pi package with the eight upstream skills and an `egm_review` tool for fresh, read-only reviewers that works alongside any existing `subagent` tool. Published on npm as `pi-egm`.
 - [dei03236/pi-egm](https://github.com/dei03236/pi-egm) - Pi extension kept in sync with upstream v0.2.0 personas. Reviewers run as in-memory sessions with no chat history, and no separate subagent extension is needed. Published on npm as `@tklu/pi-egm`.
 
@@ -214,6 +215,7 @@ Takes on the Elephant/Goldfish pattern that don't depend on Google's plugin.
 - [debashisn94/egm-aios](https://github.com/debashisn94/egm-aios) - Claude Code fork with Sonnet reviewers, approve-before-spawn and auto-routing.
 - [bhubbard/elephant-goldfish-model-rs](https://github.com/bhubbard/elephant-goldfish-model-rs) - Copy of the official plugin that adds native Rust `egm` and `goldfish` CLIs.
 - [prakash-eng615/egm-superpowers-integration](https://github.com/prakash-eng615/egm-superpowers-integration) - Hands an approved EGM design to Obra Superpowers' `writing-plans` with reusable handoff prompts, without modifying either. Includes a Spring PetClinic case study.
+- [pyojeonglim/ai-design-review-ko](https://github.com/pyojeonglim/ai-design-review-ko) - 🇰🇷 Korean translation and localization of the official plugin, for Claude Code, Codex, Cursor and Antigravity.
 
 ## Bundles and Skill Stacks
 
@@ -245,6 +247,7 @@ EGM combined with other spec-driven development (SDD) frameworks.
 - [arcobaleno64/seven-sec](https://github.com/arcobaleno64/seven-sec) - Stateless pre-commit git-diff gate. A zero-context Goldfish reviewer (Antigravity or Codex) blocks bugs, security issues and drift.
 - [msp-blip/egm-knoepfe](https://github.com/msp-blip/egm-knoepfe) - 🇩🇪 Button bar above the Claude Code input for the EGM commands, with an explanation on hover.
 - [arm-pz/economize-swarm](https://github.com/arm-pz/economize-swarm) - Agent skill that pins Goldfish reviewers to cheaper models (`haiku`, `flash`) at low effort, shares one context packet between them, and reports the saving after each run.
+- [shawermun/egm-review-loop-auto](https://github.com/shawermun/egm-review-loop-auto) - 🇷🇺 Agent skill that runs `egm-review-loop` unattended in isolated Git worktrees: it applies fixes, runs the tests, rolls back failures and stops when the review is clean. Set up for Antigravity by default.
 
 ## Domain-Specific Applications
 
@@ -259,6 +262,7 @@ EGM applied outside ordinary software specs, often through `egm-review-loop` wit
 - [siriani/elephant-referee-model](https://github.com/siriani/elephant-referee-model) - 🔬 Write research with an Elephant and have zero-context Goldfish referee it, like peer review for scientific work.
 - [linuxsunil/id-spec-studio](https://github.com/linuxsunil/id-spec-studio) - 🎓 Course design pipeline for instructional designers: brainstorm, draft, then four parallel Goldfish reviewers lock the spec.
 - [Meddelin/egm-product](https://github.com/Meddelin/egm-product) - 📋 EGM for product managers: repo and metric discovery, cross-functional reality checks and PRDs grounded in the actual stack.
+- [irihit/prd-agent-plugin](https://github.com/irihit/prd-agent-plugin) - 📝 EGM for product requirements documents, as Agent Skills and a Claude Code plugin, with Goldfish reviews against an ISO/IEC/IEEE 29148 checklist.
 - [Amz34/wire-pid-kg](https://github.com/Amz34/wire-pid-kg) - 🏭 Turns P&ID process diagrams into a queryable knowledge graph. An Elephant extracts and a zero-context Goldfish swarm reviews.
 - [scottbrowncpa-creator/ci-public](https://github.com/scottbrowncpa-creator/ci-public) - 🏫 Claude Code plugin with plain-language writing skills and blind Goldfish reviewers for school finance work. Three agents are adapted from EGM.
 - [PaulBratslavsky/strapi-product-egm](https://github.com/PaulBratslavsky/strapi-product-egm) - Plan a Strapi product. Adds fresh-context reviews to the strapi-product-builder interview.
@@ -281,6 +285,9 @@ Projects that build on the fresh-context review idea and add their own roles or 
 - [AdventurersDev/delegate-executors](https://github.com/AdventurersDev/delegate-executors) - Claude skill that plans and hands coding to the Codex and Antigravity CLIs. A fresh run from the other vendor then reviews the result as a Goldfish.
 - [takboo/prod-skills](https://github.com/takboo/prod-skills) - Agent Skills for long-lived production repos. Authoritative docs are written for a zero-history Goldfish reader, and the skills add drift checks and isolated external reviews.
 - [weslien/dsh-bvp](https://github.com/weslien/dsh-bvp) - DeepSeek Harness plugins for a single request loop: triage, split into a task graph, dispatch to Elephant and Goldfish models, run code in a gVisor sandbox and verify against the original request.
+- [Chris-Blesson/to-me-my-agents](https://github.com/Chris-Blesson/to-me-my-agents) - Claude Code skill for big jobs: it splits the work into self-contained parts for Goldfish subagents on right-sized models, then the Elephant merges and verifies one answer.
+- [Z4uR5d/agy_swarm_long](https://github.com/Z4uR5d/agy_swarm_long) - Long-running build harness for Antigravity `/swarm` with planner, generator and fresh evaluator agents. It can run headless Goldfish audits from the EGM plugin before each round's contract is locked.
+- [pactumnigrum/elyon-egregore-framework](https://github.com/pactumnigrum/elyon-egregore-framework) - 🇧🇷 Tool-agnostic method for agentic development: feature, constraint, spec, test, with the project's memory in versioned files and a Goldfish review of the spec before code.
 
 ## Learning Resources
 
@@ -353,6 +360,7 @@ Projects that build on the fresh-context review idea and add their own roles or 
 - [nicolas-found42/lessons](https://github.com/nicolas-found42/lessons) - Hands-on course with problems and solutions on a small webhook delivery project. Also available on [GitHub Pages](https://nicolas-found42.github.io/lessons/).
 - [Ricardo4guilar/Kiro-EMG](https://github.com/Ricardo4guilar/Kiro-EMG) - 🇪🇸 Step-by-step lab for learning how Kiro and EGM fit together while designing a small task CLI.
 - [danielmnunes/egm-learn](https://github.com/danielmnunes/egm-learn) - 🇧🇷 Hands-on lab for EGM v0.2.0 with the Antigravity CLI on a Java 25, Spring Boot and Gradle orders project, with guided missions.
+- [leoportogtr86/estudos-egm](https://github.com/leoportogtr86/estudos-egm) - 🇧🇷 Static guide site for installing and using EGM in Codex Desktop, Codex CLI, Claude Code and Claude Cowork, with a shared first Goldfish review exercise.
 
 ### Demos and Explainers
 
